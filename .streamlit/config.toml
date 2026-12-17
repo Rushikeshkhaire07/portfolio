@@ -1,0 +1,24 @@
+[theme]
+font = "'Poppins':https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap"
+headingFont = "'Poppins':https://fonts.googleapis.com/css2?family=Poppins:wght@600;700&display=swap"
+codeFont = "'JetBrains Mono':https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&display=swap"
+baseRadius = "0.75rem"
+buttonRadius = "999px"
+paddingTop = "0.65rem"
+paddingBottom = "0.75rem"
+
+[theme.light]
+primaryColor = "#3d7a51"
+backgroundColor = "#f5f4f0"
+secondaryBackgroundColor = "#ffffff"
+textColor = "#14171f"
+borderColor = "#d8d5cc"
+linkColor = "#2f6441"
+
+[theme.dark]
+primaryColor = "#3d7a51"
+backgroundColor = "#08090c"
+secondaryBackgroundColor = "#12151d"
+textColor = "#f3f4f6"
+borderColor = "#262b38"
+linkColor = "#7ec495"
